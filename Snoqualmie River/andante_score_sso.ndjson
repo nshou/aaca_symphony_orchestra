@@ -12814,6 +12814,7 @@
 {"type":"note_off","time":28460571,"channel":1,"id":5899}
 {"type":"note_off","time":28460571,"channel":1,"id":5900}
 {"type":"note_off","time":28460571,"channel":1,"id":5901}
+{"type":"cc","time":28464000,"number":21,"value":1.0,"track":"vln1s"}
 {"type":"note_off","time":28464000,"channel":1,"id":5896}
 {"type":"note_off","time":28464000,"channel":1,"id":5897}
 {"type":"note_off","time":28464000,"channel":1,"id":5898}
@@ -17200,6 +17201,7 @@
 {"type":"note_on","time":32663642,"channel":1,"key":67.0,"velocity":0.12,"track":"timpRoll","id":8032}
 {"type":"note_off","time":32679642,"channel":1,"id":8032}
 {"type":"note_on","time":32683642,"channel":1,"key":67.0,"velocity":0.122,"track":"timpRoll","id":8033}
+{"type":"cc","time":32688000,"number":21,"value":0.0,"track":"vln1s"}
 {"type":"note_off","time":32699642,"channel":1,"id":8033}
 {"type":"note_on","time":32703642,"channel":1,"key":67.0,"velocity":0.124,"track":"timpRoll","id":8034}
 {"type":"note_off","time":32719642,"channel":1,"id":8034}
