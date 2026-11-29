@@ -8,7 +8,7 @@ Where human emotion meets AI innovation.
 
 ## License
 
-All the contents in this repository are distributed under CC BY 4.0. See `LICENSE`.
+All the contents in this repository are distributed under CC BY-ND 4.0. See `LICENSE`.
 
 ## My Creative Process
 
