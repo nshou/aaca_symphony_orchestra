@@ -12,7 +12,7 @@ All the contents in this repository are distributed under CC BY-ND 4.0. See `LIC
 
 ## My Creative Process
 
-Every piece begins with a shared vision between me and AI. AI then composes the musical score, which is brought to life and rendered into sound using traditional computer software. From there, I listen carefully, provide feedback, and request revisions—repeating this cycle until the symphony truly resonates with my personal musical taste.
+Every piece begins with a shared vision between me and AI. AI then composes the musical score, which is brought to life and rendered into sound using traditional computer software. From there, I listen carefully, provide feedback for AI, fine-tune the note values / timing, and revise the score—repeating this cycle until the symphony truly resonates with my personal musical taste.
 
 ```
 +-------------------------------------------------+
@@ -31,8 +31,8 @@ Every piece begins with a shared vision between me and AI. AI then composes the 
                          v                                    |
 +-------------------------------------------------+           |
 | PHASE 3: RENDERING                              |           |
-| Score Rendered into Sound (Andante + SFZ)       |           |
-| Owner: Program (Traditional Software)           |           |
+| Score Rendered into Sound (Andante + SFZ)       | <--- (Revise / Repeat)
+| Owner: Program (Traditional Software)           |           ^
 +-------------------------------------------------+           |
                          |                                    |
                          v                                    |
